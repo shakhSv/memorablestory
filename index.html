@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فرنسا... يومًا ما | رسالة بصدقٍ ووفاء</title>
+  <meta name="description" content="رسالة هادئة ونقية، مستوحاة من الجمال العربي والقيم الإسلامية، تُعبّر عن التقدير والنية الطاهرة باحترامٍ وحياء." />
+  <meta name="author" content="شهريار" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="فرنسا... يومًا ما" />
+  <meta property="og:description" content="رسالة هادئة، مكتوبة بأدبٍ وحياء، للمرأة التي يُقدّرها قلبي." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+/* =========================================================
+   فرنسا أتذكرها... — Style Sheet
+   Design language: Arab architectural elegance, Islamic
+   geometric restraint, warm ivory & royal gold.
+   ========================================================= */
+
+:root {
+  /* Color tokens */
+  --color-primary: #0F3D2E;      /* Deep Emerald Green */
+  --color-secondary: #C8A96A;    /* Royal Gold */
+  --color-background: #F8F5EF;   /* Warm Ivory */
+  --color-surface: #FFFFFF;
+  --color-dark-surface: #1A1A1A;
+  --color-accent: #7A5C3E;       /* Desert Brown */
+  --color-light-accent: #E8D8B5; /* Sand Beige */
+  --color-text-primary: #222222;
+  --color-text-secondary: #6B6B6B;
+  --color-border: #E6DDCF;
+  --color-glow: rgba(200, 169, 106, 0.25);
+  --color-glow-strong: rgba(200, 169, 106, 0.45);
+
+  /* Type tokens */
+  --font-heading: "Cinzel", serif;
+  --font-subheading: "Cormorant Garamond", serif;
+  --font-body: "Poppins", sans-serif;
+  --font-arabic: "Amiri", serif;
+
+  /* Layout tokens */
+  --radius: 18px;
+  --content-max: 860px;
+  --section-pad-y: clamp(72px, 12vw, 140px);
+  --section-pad-x: clamp(20px, 6vw, 64px);
+
+  /* Motion tokens */
+  --ease-elegant: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-slow: 1.4s;
+  --dur-medium: 0.9s;
+}
+
+/* ---------------------------------------------------------
+   Reset & base
+   --------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.9;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* RTL is the primary reading direction for this document */
+html[dir="rtl"] body {
+  direction: rtl;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--color-glow-strong);
+  color: var(--color-primary);
+}
+
+/* Visible focus ring for keyboard users */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------------------------------------------------------
+   Ambient background texture (fixed, whole document)
+   --------------------------------------------------------- */
+.ambient-pattern {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%230F3D2E' stroke-width='1'%3E%3Cpath d='M60 0 L120 60 L60 120 L0 60 Z'/%3E%3Ccircle cx='60' cy='60' r='42'/%3E%3Cpath d='M60 18 L102 60 L60 102 L18 60 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 220px 220px;
+}
+
+.ambient-glow-corner {
+  position: fixed;
+  width: 46vw;
+  height: 46vw;
+  max-width: 620px;
+  max-height: 620px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(10px);
+  background: radial-gradient(circle, var(--color-glow) 0%, transparent 70%);
+}
+.ambient-glow-corner.top-start { top: -18vw; inset-inline-start: -18vw; }
+.ambient-glow-corner.bottom-end { bottom: -18vw; inset-inline-end: -18vw; }
+
+#particle-field {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------
+   Layout shell
+   --------------------------------------------------------- */
+main {
+  position: relative;
+  z-index: 2;
+}
+
+.section {
+  position: relative;
+  padding: var(--section-pad-y) var(--section-pad-x);
+  display: flex;
+  justify-content: center;
+}
+
+.section__inner {
+  width: 100%;
+  max-width: var(--content-max);
+  text-align: center;
+}
+
+.section--tint {
+  background: linear-gradient(180deg, rgba(232, 216, 181, 0.35), rgba(232, 216, 181, 0));
+}
+
+.section--dark {
+  background: var(--color-dark-surface);
+  color: var(--color-light-accent);
+}
+
+.section--dark .divider-line { background: linear-gradient(90deg, transparent, var(--color-secondary), transparent); }
+
+/* ---------------------------------------------------------
+   Ornamental arch — the recurring signature motif
+   --------------------------------------------------------- */
+.arch-frame {
+  position: relative;
+  margin: 0 auto 40px;
+  width: min(100%, 420px);
+}
+
+.arch-frame svg {
+  width: 100%;
+  height: auto;
+}
+
+.crescent-mark {
+  position: absolute;
+  top: 6px;
+  inset-inline-end: 50%;
+  transform: translateX(50%);
+  width: 34px;
+  opacity: 0.9;
+}
+
+html[dir="rtl"] .crescent-mark {
+  transform: translateX(-50%);
+}
+
+/* ---------------------------------------------------------
+   Typography
+   --------------------------------------------------------- */
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 18px;
+}
+
+.section--dark .eyebrow {
+  color: var(--color-secondary);
+}
+
+.heading-lg {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  color: var(--color-primary);
+  letter-spacing: 0.02em;
+  margin: 0 0 22px;
+}
+
+.section--dark .heading-lg {
+  color: var(--color-light-accent);
+}
+
+.heading-md {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.5rem, 3.2vw, 2rem);
+  color: var(--color-primary);
+  margin: 0 0 18px;
+}
+
+.section--dark .heading-md {
+  color: var(--color-light-accent);
+}
+
+.subheading {
+  font-family: var(--font-subheading);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.15rem, 2.4vw, 1.5rem);
+  color: var(--color-accent);
+  margin: 0 0 30px;
+}
+
+.section--dark .subheading {
+  color: var(--color-secondary);
+}
+
+.arabic-text {
+  font-family: var(--font-arabic);
+  font-size: clamp(1.25rem, 2.6vw, 1.65rem);
+  line-height: 2.15;
+  color: var(--color-text-primary);
+  max-width: 680px;
+  margin: 0 auto 20px;
+}
+
+.section--dark .arabic-text {
+  color: var(--color-light-accent);
+}
+
+.arabic-text--quote {
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  color: var(--color-primary);
+  line-height: 2.3;
+}
+
+.section--dark .arabic-text--quote {
+  color: var(--color-secondary);
+}
+
+.body-text {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.98rem;
+  color: var(--color-text-secondary);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.section--dark .body-text {
+  color: var(--color-light-accent);
+  opacity: 0.75;
+}
+
+.signature-line {
+  font-family: var(--font-subheading);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--color-secondary);
+  margin-top: 34px;
+}
+
+/* ---------------------------------------------------------
+   Divider
+   --------------------------------------------------------- */
+.divider-line {
+  width: 120px;
+  height: 1px;
+  margin: 30px auto;
+  background: linear-gradient(90deg, transparent, var(--color-secondary), transparent);
+  position: relative;
+}
+
+.divider-line::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 7px;
+  height: 7px;
+  background: var(--color-secondary);
+}
+
+/* ---------------------------------------------------------
+   Card
+   --------------------------------------------------------- */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: clamp(32px, 6vw, 56px);
+  box-shadow: 0 24px 60px -30px rgba(15, 61, 46, 0.18);
+  position: relative;
+}
+
+.card::before,
+.card::after {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border: 1.5px solid var(--color-secondary);
+  opacity: 0.55;
+}
+
+.card::before {
+  top: 14px;
+  inset-inline-start: 14px;
+  border-inline-end: none;
+  border-bottom: none;
+}
+
+.card::after {
+  bottom: 14px;
+  inset-inline-end: 14px;
+  border-inline-start: none;
+  border-top: none;
+}
+
+/* ---------------------------------------------------------
+   Hero
+   --------------------------------------------------------- */
+.hero {
+  min-height: 100vh;
+  padding-top: calc(var(--section-pad-y) + 20px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero__stars {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 720px;
+  padding: 0 24px;
+}
+
+.hero__kicker {
+  font-family: var(--font-subheading);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--color-accent);
+  margin-bottom: 8px;
+}
+
+.hero__name {
+  font-family: var(--font-heading);
+  font-size: clamp(2.6rem, 8vw, 4.4rem);
+  color: var(--color-primary);
+  letter-spacing: 0.03em;
+  margin: 0 0 6px;
+}
+
+.hero__taqallus {
+  font-family: var(--font-subheading);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--color-secondary);
+  margin-bottom: 34px;
+}
+
+.hero__lede {
+  font-family: var(--font-arabic);
+  font-size: clamp(1.2rem, 2.6vw, 1.55rem);
+  color: var(--color-text-primary);
+  line-height: 2.1;
+  margin: 0 auto 42px;
+  max-width: 560px;
+}
+
+.scroll-cue {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.72rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  text-decoration: none;
+  opacity: 0.85;
+  transition: opacity 0.4s var(--ease-elegant);
+}
+
+.scroll-cue:hover {
+  opacity: 1;
+}
+
+.scroll-cue__mark {
+  width: 1px;
+  height: 34px;
+  background: linear-gradient(180deg, var(--color-secondary), transparent);
+  animation: cue-pulse 2.6s ease-in-out infinite;
+}
+
+@keyframes cue-pulse {
+  0%, 100% { opacity: 0.35; transform: scaleY(0.8); }
+  50% { opacity: 1; transform: scaleY(1); }
+}
+
+/* ---------------------------------------------------------
+   Dua medallion section
+   --------------------------------------------------------- */
+.medallion-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 36px;
+}
+
+.medallion {
+  width: min(78vw, 300px);
+  height: min(78vw, 300px);
+  position: relative;
+}
+
+.medallion svg {
+  width: 100%;
+  height: 100%;
+  animation: medallion-breathe 7s var(--ease-elegant) infinite;
+}
+
+@keyframes medallion-breathe {
+  0%, 100% { filter: drop-shadow(0 0 10px var(--color-glow)); }
+  50% { filter: drop-shadow(0 0 26px var(--color-glow-strong)); }
+}
+
+/* ---------------------------------------------------------
+   Footer
+   --------------------------------------------------------- */
+.site-footer {
+  padding: 48px var(--section-pad-x) 60px;
+  text-align: center;
+  color: var(--color-light-accent);
+  background: var(--color-dark-surface);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+}
+
+.site-footer .crescent-mark {
+  position: static;
+  transform: none;
+  margin: 0 auto 14px;
+  opacity: 0.8;
+}
+
+/* ---------------------------------------------------------
+   Scroll reveal utility
+   --------------------------------------------------------- */
+.reveal {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity var(--dur-slow) var(--ease-elegant),
+              transform var(--dur-slow) var(--ease-elegant);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1.is-visible { transition-delay: 0.12s; }
+.reveal-delay-2.is-visible { transition-delay: 0.24s; }
+
+/* ---------------------------------------------------------
+   Responsive tuning
+   --------------------------------------------------------- */
+@media (max-width: 640px) {
+  .card {
+    padding: 28px 22px;
+  }
+  .hero {
+    min-height: 92vh;
+  }
+}
+
+@media (min-width: 1000px) {
+  .section__inner {
+    max-width: 760px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Hidden sprite sheet: reusable ornamental motifs -->
+  <svg class="visually-hidden" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="motif-arch" viewBox="0 0 200 260">
+        <path d="M18,246 L18,150 C18,64 100,22 100,22 C100,22 182,64 182,150 L182,246"
+              fill="none" stroke="var(--color-secondary)" stroke-width="1.4" />
+        <path d="M34,246 L34,152 C34,78 100,42 100,42 C100,42 166,78 166,152 L166,246"
+              fill="none" stroke="var(--color-secondary)" stroke-width="0.8" opacity="0.55" />
+        <path d="M100,10 L104,20 L114,20 L106,26 L109,36 L100,30 L91,36 L94,26 L86,20 L96,20 Z"
+              fill="var(--color-secondary)" opacity="0.85" />
+        <line x1="10" y1="246" x2="190" y2="246" stroke="var(--color-secondary)" stroke-width="1" opacity="0.5" />
+      </symbol>
+
+      <symbol id="motif-crescent" viewBox="0 0 40 40">
+        <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M20 2C10 2 2 10 2 20C2 30 10 38 20 38C22.4 38 24.7 37.5 26.8 36.6C19.7 34.2 14.6 27.6 14.6 20C14.6 12.4 19.7 5.8 26.8 3.4C24.7 2.5 22.4 2 20 2Z"
+              fill="var(--color-secondary)" />
+        <circle cx="29" cy="14" r="1.4" fill="var(--color-secondary)" />
+        <circle cx="33" cy="21" r="1" fill="var(--color-secondary)" />
+      </symbol>
+
+      <symbol id="motif-star" viewBox="0 0 40 40">
+        <g fill="none" stroke="var(--color-secondary)" stroke-width="1">
+          <path d="M20 3 L20 37 M3 20 L37 20 M7 7 L33 33 M33 7 L7 33" />
+          <circle cx="20" cy="20" r="10" />
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="ambient-pattern" aria-hidden="true"></div>
+  <div class="ambient-glow-corner top-start" aria-hidden="true"></div>
+  <div class="ambient-glow-corner bottom-end" aria-hidden="true"></div>
+  <canvas id="particle-field" aria-hidden="true"></canvas>
+
+  <main>
+
+    <!-- ============ 1. الترحيب ============ -->
+    <header class="section hero" id="welcome">
+      <div class="hero__content">
+        <div class="arch-frame" aria-hidden="true">
+          <svg viewBox="0 0 200 260"><use href="#motif-arch" /></svg>
+        </div>
+        <p class="hero__kicker">بكل احترامٍ وحياء</p>
+        <h1 class="hero__name">عارفة</h1>
+        <p class="hero__taqallus">آري</p>
+        <p class="hero__lede">
+          عارفة، سأستأذن منك بضع دقائق من وقتك، لأقول ما لطالما احتفظ به القلب بأدبٍ وصمت.
+        </p>
+        <a class="scroll-cue" href="#description">
+          <span>تفضّلي بالمتابعة</span>
+          <span class="scroll-cue__mark" aria-hidden="true"></span>
+        </a>
+      </div>
+    </header>
+
+    <!-- ============ 2. أجمل وصفٍ لها ============ -->
+    <section class="section" id="description" aria-labelledby="description-heading">
+      <div class="section__inner reveal">
+        <p class="eyebrow">الوصف</p>
+        <div class="arch-frame" aria-hidden="true" style="width:min(100%,220px)">
+          <svg viewBox="0 0 200 260"><use href="#motif-arch" /></svg>
+        </div>
+        <h2 id="description-heading" class="heading-lg">أجمل وصفٍ لكِ</h2>
+        <div class="divider-line" aria-hidden="true"></div>
+        <div class="card">
+          <p class="arabic-text">
+            فرنسا... تلك المدينة التي نتحدث عنها دائمًا، ونقول: سنذهب إليها معًا يومًا ما.
+            لم نزرها بعد، لكنها تبقى حلمًا صغيرًا نحمله بيننا، ووعدًا أتمنى أن يتحقق بإذن الله.
+          </p>
+          <p class="arabic-text">
+            وفي انتظار ذلك اليوم، رأيتُ فيكِ ما لا تراه العين بسهولة: قلبًا طيبًا، وروحًا هادئة،
+            وحضورًا يترك أثرًا دون أن يرفع صوتًا.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. لماذا أقدّرها ============ -->
+    <section class="section section--tint" id="why" aria-labelledby="why-heading">
+      <div class="section__inner reveal">
+        <p class="eyebrow">التقدير</p>
+        <h2 id="why-heading" class="heading-lg">لماذا أقدّركِ؟</h2>
+        <div class="divider-line" aria-hidden="true"></div>
+        <div class="card">
+          <p class="arabic-text">
+            أقدّركِ لأنكِ أطيب فتاة عرفتها، ولأنكِ تملكين أرقّ شخصية وأجمل روح عرفتها في حياتي.
+          </p>
+          <p class="arabic-text">
+            طيبة قلبكِ، وحسن تفكيركِ، واهتمامكِ بمن حولكِ، كل ذلك جعلني أراكِ بعينٍ مختلفة،
+            عينٍ ترى القيمة قبل أن ترى الظاهر.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. أصدق مشاعري ============ -->
+    <section class="section" id="feelings" aria-labelledby="feelings-heading">
+      <div class="section__inner reveal">
+        <p class="eyebrow">من القلب</p>
+        <h2 id="feelings-heading" class="heading-lg">أصدق مشاعري</h2>
+        <p class="subheading">كلماتٌ لم تُقل من قبل، تُقال الآن بأدبٍ</p>
+        <div class="divider-line" aria-hidden="true"></div>
+        <div class="card">
+          <p class="arabic-text arabic-text--quote">
+            لا أريد أن أنساكِ أبدًا، وأتمنى أن أبقى دائمًا إلى جانبكِ.
+          </p>
+          <p class="arabic-text">
+            أريد أن أمسك يدكِ بقوة، وألا أتركها أبدًا؛ ليس بكلامٍ عابر، بل بنيةٍ يعلمها الله وحده.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. نيّاتي الطاهرة للمستقبل ============ -->
+    <section class="section section--tint" id="future" aria-labelledby="future-heading">
+      <div class="section__inner reveal">
+        <p class="eyebrow">المستقبل بإذن الله</p>
+        <h2 id="future-heading" class="heading-lg">نيّاتي الطاهرة للمستقبل</h2>
+        <div class="divider-line" aria-hidden="true"></div>
+        <div class="card">
+          <p class="arabic-text">
+            نيّتي أن أكون معكِ بالحلال، وأن يرزقنا الله كل خير، ويجمع بيننا على الخير والبركة.
+          </p>
+          <p class="arabic-text">
+            أن نبني حياتنا معًا بالحلال، وأن نسير في طريق العمر جنبًا إلى جنب، إن كانتِ القسمة
+            والنصيب، بإذن الله.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. قسم الدعاء ============ -->
+    <section class="section" id="dua" aria-labelledby="dua-heading">
+      <div class="section__inner reveal">
+        <p class="eyebrow">دعاء</p>
+        <h2 id="dua-heading" class="heading-md visually-hidden">قسم الدعاء</h2>
+        <div class="medallion-wrap" aria-hidden="true">
+          <div class="medallion">
+            <svg viewBox="0 0 300 300">
+              <circle cx="150" cy="150" r="130" fill="none" stroke="var(--color-secondary)" stroke-width="1" opacity="0.6" />
+              <circle cx="150" cy="150" r="104" fill="none" stroke="var(--color-secondary)" stroke-width="0.8" opacity="0.4" />
+              <g stroke="var(--color-secondary)" stroke-width="0.9" opacity="0.55">
+                <path d="M150 30 L150 270 M30 150 L270 150 M55 55 L245 245 M245 55 L55 245" />
+              </g>
+              <g stroke="var(--color-secondary)" stroke-width="1.1" opacity="0.8">
+                <polygon points="150,60 172,128 244,128 186,170 208,238 150,196 92,238 114,170 56,128 128,128"
+                         fill="none" />
+              </g>
+              <circle cx="150" cy="150" r="46" fill="var(--color-background)" stroke="var(--color-secondary)" stroke-width="1" />
+            </svg>
+          </div>
+        </div>
+        <blockquote class="arabic-text arabic-text--quote">
+          رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 7. الرسالة الختامية ============ -->
+    <section class="section section--dark" id="final" aria-labelledby="final-heading">
+      <div class="section__inner reveal">
+        <div class="arch-frame" aria-hidden="true" style="width:min(100%,240px)">
+          <svg viewBox="0 0 200 260"><use href="#motif-arch" /></svg>
+        </div>
+        <p class="eyebrow">الخاتمة</p>
+        <h2 id="final-heading" class="heading-lg">سأنتظركِ</h2>
+        <div class="divider-line" aria-hidden="true"></div>
+        <p class="arabic-text arabic-text--quote">
+          سأنتظركِ، وسيأتي يومٌ — إن شاء الله — إن كانتِ القسمة والنصيب، فسآتي لأخذكِ بالحلال.
+        </p>
+        <p class="signature-line">بصدقٍ ووفاء، شهريار</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <svg class="crescent-mark" viewBox="0 0 40 40" width="22" height="22" aria-hidden="true">
+      <use href="#motif-crescent" />
+    </svg>
+    <p>كُتبت هذه الكلمات بنيةٍ طاهرة وأدبٍ، رجاءَ رضا الله أولًا.</p>
+  </footer>
+
+  <script>
+/**
+ * فرنسا أتذكرها... — Behaviour layer
+ * Two responsibilities only, kept deliberately quiet:
+ *   1. Reveal each section gently as it enters the viewport.
+ *   2. Drift a small field of golden particles behind the content.
+ * Both respect prefers-reduced-motion.
+ */
+
+(function () {
+  "use strict";
+
+  var prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  /* -----------------------------------------------------------
+     1. Scroll reveal
+     ----------------------------------------------------------- */
+  function initScrollReveal() {
+    var revealEls = document.querySelectorAll(".reveal");
+
+    if (!("IntersectionObserver" in window) || prefersReducedMotion) {
+      revealEls.forEach(function (el) {
+        el.classList.add("is-visible");
+      });
+      return;
+    }
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        root: null,
+        rootMargin: "0px 0px -10% 0px",
+        threshold: 0.18,
+      }
+    );
+
+    revealEls.forEach(function (el) {
+      observer.observe(el);
+    });
+  }
+
+  /* -----------------------------------------------------------
+     2. Floating golden particles
+     ----------------------------------------------------------- */
+  function initParticleField() {
+    var canvas = document.getElementById("particle-field");
+    if (!canvas || prefersReducedMotion) {
+      if (canvas) canvas.remove();
+      return;
+    }
+
+    var ctx = canvas.getContext("2d");
+    var particles = [];
+    var particleCount = window.innerWidth < 640 ? 16 : 30;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var width, height;
+
+    function resize() {
+      width = window.innerWidth;
+      height = document.documentElement.scrollHeight;
+      canvas.width = width * dpr;
+      canvas.height = window.innerHeight * dpr;
+      canvas.style.width = width + "px";
+      canvas.style.height = window.innerHeight + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function createParticle() {
+      return {
+        x: Math.random() * width,
+        y: Math.random() * window.innerHeight,
+        radius: Math.random() * 1.6 + 0.6,
+        speedY: -(Math.random() * 0.12 + 0.03),
+        speedX: (Math.random() - 0.5) * 0.05,
+        opacity: Math.random() * 0.35 + 0.08,
+        phase: Math.random() * Math.PI * 2,
+      };
+    }
+
+    function seedParticles() {
+      particles = [];
+      for (var i = 0; i < particleCount; i++) {
+        particles.push(createParticle());
+      }
+    }
+
+    function tick(time) {
+      ctx.clearRect(0, 0, width, window.innerHeight);
+      particles.forEach(function (p) {
+        p.y += p.speedY;
+        p.x += p.speedX + Math.sin(time / 4000 + p.phase) * 0.05;
+
+        if (p.y < -10) {
+          p.y = window.innerHeight + 10;
+          p.x = Math.random() * width;
+        }
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(200, 169, 106, " + p.opacity + ")";
+        ctx.fill();
+      });
+
+      requestAnimationFrame(tick);
+    }
+
+    resize();
+    seedParticles();
+    requestAnimationFrame(tick);
+
+    var resizeTimeout;
+    window.addEventListener("resize", function () {
+      clearTimeout(resizeTimeout);
+      resizeTimeout = setTimeout(function () {
+        resize();
+        seedParticles();
+      }, 200);
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("is-visible")});
+    initScrollReveal();
+    initParticleField();
+  });
+})();
+
+  </script>
+</body>
+</html>
